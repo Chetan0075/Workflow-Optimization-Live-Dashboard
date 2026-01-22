@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <title>AI-Driven Workflow Optimization & Delay Prediction Platform</title>
+    <link rel="stylesheet" href="style.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <section class="hero">
+        <h1>AI-Driven Workflow Optimization & Delay Prediction Platform</h1>
+        <p class="subtitle">
+            End-to-end analytics solution for bottleneck detection, resource optimization, and delivery risk forecasting
+            in IT service organizations.
+        </p>
+        <p class="author">Chetan Suraswal</p>
+    </section>
+
+    <section class="impact">
+        <div class="impact-card">
+            <h3>Workflow Bottlenecks</h3>
+            <p>Cycle Time Variance & Delay Drivers</p>
+        </div>
+        <div class="impact-card">
+            <h3>Resource Optimization</h3>
+            <p>Utilization, Cost & Skill Alignment</p>
+        </div>
+        <div class="impact-card">
+            <h3>Predictive Intelligence</h3>
+            <p>Delay Risk & Workload Forecasting</p>
+        </div>
+    </section>
+
+    <section class="dashboard">
+        <div class="iframe-wrapper">
+            <iframe title="Consulting-Grade Dashboard" width="600" height="373.5"
+                src="https://app.powerbi.com/view?r=eyJrIjoiNGE5MzdhZjktMjIwOS00ZmQzLWE3OTQtMzhiM2IxZGNiNDY3IiwidCI6IjllYmMyNmM5LTM3OTItNDQxYy05M2Y4LTAzYTg2YTNiMDI2MiJ9"
+                frameborder="0" allowFullScreen="true"></iframe>
+            </iframe>
+        </div>
+    </section>
+
+    <div class="architecture">
+        <button onclick="openArch()">View System Architecture</button>
+    </div>
+
+    <div id="archModal" class="modal">
+        <div class="modal-content">
+            <p>Data Sources → SQL Warehouse → Feature Engineering → ML Models → Power BI → Web Interface</p>
+        </div>
+    </div>
+
+
+    <section class="tech-stack">
+        <p>SQL · Power BI · Python · Machine Learning · Time Series · Optimization</p>
+    </section>
+
+    <section class="case-study">
+        <a href="https://github.com/Chetan0075/Workflow-Optimization-Predictive-Analytics/blob/main/Data/Case%20Study/AI_Driven_Workflow_Optimization_Case_Study.pdf" target="_blank">Download Technical Case Study (PDF)</a>
+    </section>
+
+
+    <footer>
+        <p>Designed as an enterprise-grade analytics platform for IT service organizations</p>
+        <p class="author">Chetan Suraswal</p>
+    </footer>
+
+    <script>
+        function openArch() {
+            document.getElementById("archModal").style.display = "block";
+        }
+
+        window.onclick = function (event) {
+            const modal = document.getElementById("archModal");
+            if (event.target === modal) {
+                modal.style.display = "none";
+            }
+        }
+    </script>
+
+
+</body>
+
+</html>
